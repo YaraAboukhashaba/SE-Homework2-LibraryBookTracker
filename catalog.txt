@@ -1,0 +1,4 @@
+Clean Code:Robert Martin:9780132350884:3
+Effective Java:Joshua Bloch:9780134685991:4
+The Pragmatic Programmer:Andy Hunt:9780201616224:2
+Bad Line:::123:0

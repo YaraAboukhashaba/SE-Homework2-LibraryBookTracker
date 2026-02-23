@@ -1,0 +1,1 @@
+[2026-02-23T23:39:33.864216] INVALID: "Bad Line:::123:0" - MalformedBookEntryException: Line must have 4 fields (Title:Author:ISBN:Copies).
